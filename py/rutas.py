@@ -8,4 +8,4 @@ rutas = Blueprint('rutas', __name__)
 
 @rutas.route('/', methods=['GET', 'POST'])
 def main():
-    return render_template('index.html')
+    return render_template('main.html')

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mateo Frasinelli - Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <main class="portfolio">
+
+        <!-- HEADER / HERO -->
+        <div class="overlay-container">
+            <header class="portfolio__header header">
+                <div class="header__inner">
+                    <h1 class="header__name">&#60; Juan</h1>
+                    <h1 class="header__name" style="margin-top: -50px;">Mateo &#62;</h1>
+                    <br>
+                    <h1 class="header__name" style="margin-top: -150px;">&fnof; </h1>
+                    <br>
+                    <h1 class="header__name" style="margin-top: -40px;">Frasinelli</h1>
+
+                    <p class="header__title">Full‑Stack Developer</p>
+                    <div class="header__actions">
+                        <a class="btn btn--primary header__download" href="{{ url_for('static', filename='images/Juan Mateo Frasinelli Curriculum Vitae CV.pdf') }}" download>Descargar CV (PDF)</a>
+                    </div>
+                </div>
+            </header>
+        </div>
+        <!-- DATOS PERSONALES -->
+        <section class="portfolio__personal personal" id="datos-personales">
+            <h2 class="section__title">Datos personales</h2>
+            <div class="personal__grid">
+                <div class="personal__photo" aria-hidden="true"><!-- Imagen o avatar -->
+                    <img src="{{ url_for('static', filename='images/foto.jpg') }}" />
+                </div>
+                <div class="personal__info">
+                    <p class="personal__summary">Soy un estudiante de programacio</p>
+                    <ul class="personal__details">
+                        <li class="personal__item"><strong>Email:</strong> <span
+                                class="personal__value">jmfrasinelli@gmail.com</span></li>
+                        <li class="personal__item"><strong>Teléfono:</strong> <span class="personal__value">+54 9 351
+                                512 8482</span></li>
+                        <li class="personal__item"><strong>Ubicación:</strong> <span class="personal__value">Córdoba,
+                                Argentina</span></li>
+                        <li class="personal__item"><strong>GitHub:</strong> <a class="personal__link"
+                                href="https://github.com/frasJuanMateo">github.com/frasJuanMateo</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ESTUDIOS -->
+        <section class="portfolio__education education" id="estudios">
+            <h2 class="section__title">Formación académica</h2>
+            <div class="education__list">
+                <article class="education__item">
+                    <h3 class="education__degree">Secundario Tecnico Completo / Ingeniería en programacion — Instituto Tecnico Renault</h3>
+                    <div class="education__meta">2020 — 2026 | Córdoba, Argentina</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONOCIMIENTOS / TECNOLOGÍAS -->
+        <section class="portfolio__skills skills" id="conocimientos">
+            <h2 class="section__title">Conocimientos y tecnologías</h2>
+            <div class="skills__groups">
+                <div class="skills__group">
+                    <h4 class="skills__group-title">Lenguajes</h4>
+                    <ul class="skills__list">
+                        <li class="skill">Python</li>
+                        <li class="skill">HTML</li>
+                        <li class="skill">CSS</li>
+                        <li class="skill">JavaScript (ES6+)</li>
+                        <li class="skill">SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skills__group">
+                    <h4 class="skills__group-title">Frameworks / Librerías</h4>
+                    <ul class="skills__list">
+                        <li class="skill">Flask</li>
+                        <li class="skill">React</li>
+                        <li class="skill">Django</li>
+                        <li class="skill">Flet</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS (ÚTIL PARA PORTFOLIO) -->
+        <section class="portfolio__projects projects" id="proyectos">
+            <h2 class="section__title">Proyectos destacados</h2>
+            <div class="projects__grid">
+                <article class="project__item">
+                    <h3 class="project__title">Proyecto A</h3>
+                    <p class="project__desc">Breve descripción del proyecto, rol y tecnologías usadas.</p>
+                    <div class="project__meta">Link: <a href="#">github.com/usuario/proyecto-a</a></div>
+                </article>
+
+                <article class="project__item">
+                    <h3 class="project__title">Proyecto B</h3>
+                    <p class="project__desc">Breve descripción del proyecto, rol y tecnologías usadas.</p>
+                    <div class="project__meta">Link: <a href="#">ver demo</a></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICACIONES / CURSOS -->
+        <section class="portfolio__certifications certifications" id="certificaciones">
+            <h2 class="section__title">Certificaciones y cursos</h2>
+            <ul class="certifications__list">
+                <li class="certification__item">Certificado XYZ — Institución — 2024</li>
+                <li class="certification__item">Curso ABC — Plataforma — 2023</li>
+            </ul>
+        </section>
+
+        <!-- IDIOMAS -->
+        <section class="portfolio__languages languages" id="idiomas">
+            <h2 class="section__title">Idiomas</h2>
+            <ul class="languages__list">
+                <li class="language__item">Español — Nativo</li>
+                <li class="language__item">Inglés — C1 (Avanzado)</li>
+            </ul>
+        </section>
+
+        <!-- OTROS DATOS (DISPONIBILIDAD, HOBBIES) -->
+        <section class="portfolio__additional additional" id="otros-datos">
+            <h2 class="section__title">Otros datos útiles</h2>
+            <ul class="additional__list">
+                <li class="additional__item"><strong>Disponibilidad:</strong> Inmediata / 1 mes / remoto</li>
+                <li class="additional__item"><strong>Permiso de trabajo:</strong> Disponible en País</li>
+                <li class="additional__item"><strong>Intereses:</strong> Open source, IA, automatización</li>
+            </ul>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="portfolio__footer footer">
+            <div class="footer__inner">
+                <p class="footer__copy">© <span class="footer__year">2025</span> Juan Mateo Frasinelli. Todos los
+                    derechos
+                    reservados.</p>
+                <nav class="footer__nav">
+                    <a href="#estudios">Estudios</a>
+                    <a href="#experiencia">Experiencia</a>
+                    <a href="#conocimientos">Conocimientos</a>
+                </nav>
+            </div>
+        </footer>
+
+    </main>
+</body>
+
+</html>
